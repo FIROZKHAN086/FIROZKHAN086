@@ -71,20 +71,6 @@ with a focus on **clean UI, smooth UX, and real-world impact**.
 * 🔥 Implement smooth scroll & interactive UX
 
 ---
-
-## 📂 Featured Projects
-
-* 🛒 E-commerce Website (React + Node + MongoDB)
-* 🍔 Food Delivery App
-* 🔐 Authentication System (Firebase / Clerk)
-* 📦 Portfolio Website (Animated UI)
-
-👉 More: https://firozkhan.site
-
-
-
-
-
 ---
 
 ## 📬 Connect With Me
